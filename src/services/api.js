@@ -1,6 +1,6 @@
 import axios from "axios";
 
 export default axios.create({
-  // Gamitin ang URL na nag-work sa iyo:
-  baseURL: "https://se2-lab-6-deployment-ethics-and-system.onrender.com"
-}); 
+  // Ituro sa local backend mo na tumatakbo sa port 10000
+  baseURL: "http://localhost:10000" 
+});
